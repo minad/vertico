@@ -2,6 +2,11 @@
 #+author: Daniel Mendler
 #+language: en
 
+* Development
+
+- =vertico--resize-window=: Make sure that miniwindow resizing works even if the
+  miniwindow is not selected.
+
 * Version 2.15 (2026-09-13)
 
 - Call =REQUIRE-MATCH= function only on minibuffer exit to avoid performance
